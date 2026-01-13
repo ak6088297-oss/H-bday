@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HBD Shahzeb Bhai 👑</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@700&family=Bungee&display=swap" rel="stylesheet">
+    <style>
+        body {
+            background: #0f2027;
+            background: linear-gradient(135deg,#0f2027,#203a43,#2c5364);
+            color: white;
+            text-align: center;
+            margin: 0;
+            overflow-x: hidden;
+            font-family: 'Poppins', sans-serif;
+        }
+        .container { padding: 30px; }
+        h1 { font-family: 'Bungee', cursive; font-size: 3rem; color: #ffcc00; text-shadow: 3px 3px #ff0055; }
+        .name-tag {
+            background: white; color: black; padding: 10px 25px;
+            display: inline-block; border-radius: 50px; font-size: 1.5rem;
+            margin: 20px 0; animation: bounce 2s infinite;
+        }
+        @keyframes bounce { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-10px); } }
+        .funny-box {
+            background: rgba(255,255,255,0.1); padding: 20px;
+            border-radius: 15px; border-left: 8px solid #ffcc00;
+            max-width: 500px; margin: 20px auto; font-size: 1.2rem;
+        }
+        .meme-gif { width: 80%; max-width: 300px; border-radius: 15px; margin: 20px 0; }
+        .btn {
+            background: #ff0055; color: white; border: none; padding: 15px 30px;
+            font-size: 1.2rem; border-radius: 50px; cursor: pointer;
+        }
+        .confetti { position: fixed; top: -10px; width: 10px; height: 10px; animation: fall 4s linear infinite; }
+        @keyframes fall { to { transform: translateY(105vh) rotate(360deg); } }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <h1>🎉 HAPPY BIRTHDAY 🎉</h1>
+    <div class="name-tag">Shahzeb Dalla 😎</div>
+
+    <div class="funny-box">
+        मस्ती भरी रात है तू भी हमारे साथ है<br>
+        भूत भी तुम्हे देखकर भाग जाए<br>
+        कुछ ऐसी तुम्हारी बात है !<br>
+        <strong>HBD Shahzeb Bhai 🤣😂</strong>
+    </div>
+
+    <img src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExNHJndXp4OHRxc3R5bXptY3RqcXJ4cWRqcmZ5bHhyYnhyeXpndXp4dyZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/L9E74v7Iatx4d16wV9/giphy.gif" class="meme-gif">
+
+    <br>
+    <button class="btn" onclick="celebrate()">Click for Surprise! 🎁</button>
+</div>
+
+<script>
+    function celebrate() {
+        alert("Bhai Treat kab de raha hai? 🍕😂");
+        for(let i=0; i<100; i++) {
+            let div = document.createElement("div");
+            div.className = "confetti";
+            div.style.left = Math.random() * 100 + "vw";
+            div.style.backgroundColor = `hsl(${Math.random() * 360}, 100%, 50%)`;
+            div.style.animationDuration = (Math.random() * 2 + 2) + "s";
+            document.body.appendChild(div);
+        }
+    }
+</script>
+</body>
+</html>
